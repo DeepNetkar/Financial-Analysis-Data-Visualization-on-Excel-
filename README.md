@@ -1,0 +1,2 @@
+# Financial-Analysis-Data-Visualization-on-Excel-
+At Data Visualization Internship at Cognifyz Technologies, I worked on transforming raw operational and financial datasets into clear Visualization. Enhancing KPI visibility and enabling faster decision-making through well-structured dashboards and automated Excel summaries. This strengthened my skills in MS Excel, Pivot Table and data storytelling
